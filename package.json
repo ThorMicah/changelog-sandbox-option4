@@ -1,0 +1,6 @@
+{
+  "name": "changelog-sandbox",
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0"
+  }
+}
